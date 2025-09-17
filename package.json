@@ -1,0 +1,15 @@
+{
+  "name": "semantix-ai-search",
+  "version": "1.0.0",
+  "description": "Zero-HTML AI search for ecommerce stores",
+  "main": "dist/search.min.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/semantix-search.git"
+  },
+  "keywords": ["search", "ai", "ecommerce", "shopify", "zero-html"],
+  "author": "Your Name",
+  "license": "MIT",
+  "files": ["dist/"],
+  "jsdelivr": "dist/search.min.js"
+} 
