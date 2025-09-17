@@ -1,15 +1,58 @@
 {
-  "name": "semantix-ai-search",
-  "version": "1.0.0",
-  "description": "Zero-HTML AI search for ecommerce stores",
-  "main": "dist/search.min.js",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/yourusername/semantix-search.git"
-  },
-  "keywords": ["search", "ai", "ecommerce", "shopify", "zero-html"],
-  "author": "Your Name",
-  "license": "MIT",
-  "files": ["dist/"],
-  "jsdelivr": "dist/search.min.js"
-} 
+    "name": "semantix-ai-search",
+    "version": "1.0.0",
+    "description": "Zero-HTML AI search for ecommerce stores - Just add one script tag and get intelligent search with autocomplete, analytics, and beautiful results pages",
+    "main": "dist/search.min.js",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/yourusername/semantix-search.git"
+    },
+    "homepage": "https://github.com/yourusername/semantix-search#readme",
+    "keywords": [
+      "search",
+      "ai",
+      "artificial-intelligence", 
+      "ecommerce",
+      "shopify",
+      "woocommerce",
+      "autocomplete",
+      "zero-html",
+      "semantic-search",
+      "no-code",
+      "javascript",
+      "cdn",
+      "plugin"
+    ],
+    "author": {
+      "name": "Your Name",
+      "email": "your.email@example.com",
+      "url": "https://your-website.com"
+    },
+    "license": "MIT",
+    "bugs": {
+      "url": "https://github.com/yourusername/semantix-search/issues"
+    },
+    "files": [
+      "dist/",
+      "README.md",
+      "LICENSE"
+    ],
+    "jsdelivr": "dist/search.min.js",
+    "unpkg": "dist/search.min.js",
+    "scripts": {
+      "build": "node build.js",
+      "minify": "terser dist/search.js --compress --mangle --comments '/^!/' -o dist/search.min.js",
+      "test": "node test.js",
+      "dev": "node build.js && open examples/demo.html",
+      "release": "npm run build && git add dist/ && git commit -m 'Build update' || true"
+    },
+    "engines": {
+      "node": ">=12.0.0"
+    },
+    "browserslist": [
+      "> 1%",
+      "last 2 versions",
+      "not dead",
+      "ie >= 11"
+    ]
+  }
